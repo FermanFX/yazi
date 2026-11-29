@@ -1,3 +1,4 @@
+# Statement One
 First Break Picking (FBP) — seysmik dalğanın yerin dərinliyindən qayıdaraq sensorlara (geofonlara) ilk dəfə çatdığı dəqiq anın tapılmasıdır. Təsəvvür edin ki, yerin səthində süni səs/zərbə dalğası yaradırsan və yerin altında müxtəlif süxur layları (qum, gil, əhəngdaşı, filiz) var. Dalğa aşağı gedir, laylardan qayıdır və səthdəki sensorlar bu titrəyişi yazır, qeydə alır. Sensorun qeyd etdiyi qrafikdə (seysmoqramda) ilk sakit xəttin ilk dəfə pozulduğu nöqtə "first break" (ilk qırılma/gəliş anı) adlanır.
 FBP nə iş görür və nə üçün faydalıdır?
   Bu kiçik görünən nöqtənin tapılması bütün seysmik emalın təməlidir:
