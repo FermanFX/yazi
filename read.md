@@ -1,0 +1,1 @@
+https://www.aiacademy.edu.az/certificates/verify/68dc8d2d-7ee0-42ec-8249-f9e943f01bb1
